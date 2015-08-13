@@ -1,3 +1,5 @@
+[An Introduction to JavaScript Automation with Gulp](http://www.toptal.com/nodejs/an-introduction-to-automation-with-gulp?utm_source=Engineering+Blog+Subscribers&utm_campaign=0e0d2f7358-blog_gulp&utm_medium=email&utm_term=0_af8c2cde60-0e0d2f7358-111642877)
+
 [Advanced gulpjs File](http://www.mikestreety.co.uk/blog/an-advanced-gulpjs-file)
 
 [CSS Tips](http://www.toptal.com/css/tips-and-practices?utm_source=Engineering+Blog+Subscribers&utm_campaign=2df23b1830-tips_css&utm_medium=email&utm_term=0_af8c2cde60-2df23b1830-111642877)
