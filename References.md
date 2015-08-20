@@ -1,7 +1,5 @@
 [An Introduction to JavaScript Automation with Gulp](http://www.toptal.com/nodejs/an-introduction-to-automation-with-gulp?utm_source=Engineering+Blog+Subscribers&utm_campaign=0e0d2f7358-blog_gulp&utm_medium=email&utm_term=0_af8c2cde60-0e0d2f7358-111642877)
 
-[fast nunjucks](https://github.com/willianjusten/Fast-nunjucks)
-
 [Optimizing Mobile Web Apps for iOS](http://blog.teamtreehouse.com/optimizing-mobile-web-apps-ios)
 
 [Advanced gulpjs File](http://www.mikestreety.co.uk/blog/an-advanced-gulpjs-file)
@@ -25,3 +23,4 @@
 * [Gulp Boilerplate For Web Designers](https://github.com/tsevdos/Gulp-boilerplate-for-web-designers)
 * [Fast](https://github.com/willianjusten/Fast)
 * [gulp-starter](https://github.com/greypants/gulp-starter)
+* [fast nunjucks](https://github.com/willianjusten/Fast-nunjucks)
