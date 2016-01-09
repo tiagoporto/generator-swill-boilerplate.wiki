@@ -18,7 +18,7 @@
 * [fastshell](http://hosseinkarami.com/fastshell/)
 * [harvest](http://www.ryanbensonmedia.com/harvest)
 * [WSK](https://developers.google.com/web/starter-kit/)
-* [Gulp Biolerplate](https://github.com/jh3y/gulp-boilerplate-v2)
+* [Gulp Boilerplate](https://github.com/jh3y/gulp-boilerplate-v2)
 * [gulp Web App Workflow](https://github.com/rmdias/gulp-web-app-workflow)
 * [Gulp Boilerplate For Web Designers](https://github.com/tsevdos/Gulp-boilerplate-for-web-designers)
 * [Fast](https://github.com/willianjusten/Fast)
