@@ -4,6 +4,8 @@
 
 [Advanced gulpjs File](http://www.mikestreety.co.uk/blog/an-advanced-gulpjs-file)
 
+[Killer SVG Workflow](http://mattsoria.com/killersvgworkflow/)
+
 [CSS Tips](http://www.toptal.com/css/tips-and-practices?utm_source=Engineering+Blog+Subscribers&utm_campaign=2df23b1830-tips_css&utm_medium=email&utm_term=0_af8c2cde60-2df23b1830-111642877)
 
 [Splitting Gulpfile](http://macr.ae/article/splitting-gulpfile-multiple-files.html)
