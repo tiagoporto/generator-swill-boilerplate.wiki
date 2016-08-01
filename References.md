@@ -22,6 +22,8 @@
 
 # Others boilerplates
 * [fastshell](http://hosseinkarami.com/fastshell/)
+* [kratos](https://github.com/LFeh/kratos-boilerplate)
+* [deimos](https://github.com/ribeiroevandro/deimos-boilerplate)
 * [harvest](http://www.ryanbensonmedia.com/harvest)
 * [WSK](https://developers.google.com/web/starter-kit/)
 * [Gulp Boilerplate](https://github.com/jh3y/gulp-boilerplate-v2)
