@@ -20,6 +20,8 @@
 
 [mobile boilerplate](https://html5boilerplate.com/mobile/)
 
+[gulp-generator](http://www.steelaxe.io/gulp-generator)
+
 # Others boilerplates
 * [fastshell](http://hosseinkarami.com/fastshell/)
 * [kratos](https://github.com/LFeh/kratos-boilerplate)
