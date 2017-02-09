@@ -6,6 +6,9 @@
 
 [Killer SVG Workflow](http://mattsoria.com/killersvgworkflow/)
 
+
+["Javascript Tooling - The Evolution and Future of JS & Front-end Build Tools"](https://blog.qmo.io/javascript-tooling-the-evolution-and-future-of-js-front-end-build-tools/)
+
 [CSS Tips](http://www.toptal.com/css/tips-and-practices?utm_source=Engineering+Blog+Subscribers&utm_campaign=2df23b1830-tips_css&utm_medium=email&utm_term=0_af8c2cde60-2df23b1830-111642877)
 
 [Splitting Gulpfile](http://macr.ae/article/splitting-gulpfile-multiple-files.html)
