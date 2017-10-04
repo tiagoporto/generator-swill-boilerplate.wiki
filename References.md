@@ -25,6 +25,8 @@
 
 [gulp-generator](http://www.steelaxe.io/gulp-generator)
 
+[inputs](http://output.jsbin.com/mimuko)
+
 # Others boilerplates
 * [fastshell](http://hosseinkarami.com/fastshell/)
 * [kratos](https://github.com/LFeh/kratos-boilerplate)
