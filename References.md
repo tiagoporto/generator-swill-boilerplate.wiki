@@ -27,6 +27,8 @@
 
 [inputs](http://output.jsbin.com/mimuko)
 
+[Gulp- Guia Definitivo - Mão na Massa](https://www.youtube.com/watch?v=HB0BSA93K4M&list=PLtluGZbI5EShPPQh7TxfxMaFwDsktHi4V)
+
 # Others boilerplates
 * [fastshell](http://hosseinkarami.com/fastshell/)
 * [kratos](https://github.com/LFeh/kratos-boilerplate)
