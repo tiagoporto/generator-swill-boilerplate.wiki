@@ -1,3 +1,6 @@
+
+[Combine Webpack with Gulp 4](https://css-tricks.com/combine-webpack-gulp-4/)
+
 [An Introduction to JavaScript Automation with Gulp](http://www.toptal.com/nodejs/an-introduction-to-automation-with-gulp?utm_source=Engineering+Blog+Subscribers&utm_campaign=0e0d2f7358-blog_gulp&utm_medium=email&utm_term=0_af8c2cde60-0e0d2f7358-111642877)
 
 [Optimizing Mobile Web Apps for iOS](http://blog.teamtreehouse.com/optimizing-mobile-web-apps-ios)
